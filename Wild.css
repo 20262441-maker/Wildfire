@@ -1,0 +1,592 @@
+body {
+    margin: 0;
+    font-family: "Georgia", Times, serif;
+    background-color: #f1efef;
+}
+
+header {
+    background-image: url("PIN.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: rgb(255, 255, 255);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;  
+    justify-content: space-between;
+    background-color: #4e0f06;
+    padding: 10px 20px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a.active {
+    background-color: #8b2418;
+    color: #ffd6a5;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    
+}
+
+nav a:hover {
+    color: rgb(255, 0, 0);
+    background-color: #8b2415;
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a:active {
+    transform: translateY(-2px);
+}
+
+nav a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+/* Slide Animation */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Card overall */
+.card {
+    width: 900px; max-width: 95%; 
+    min-height: 250px;
+    padding: 30px;
+    border: 1px solid #f5f5f5;
+    border-top: 3px solid #8b2415;
+    border-left: 5px solid #8b2415;
+    border-radius: 20px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px rgba(43, 41, 20, 0.5);
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    animation: slideIn 0.7s ease-out;
+}
+
+.card p {
+    flex: 1;
+    text-align: left;
+    line-height: 1.6;
+    margin: 0;
+    padding: 10px;
+}
+
+.card-content p + p {
+    margin-top: 12px;
+}
+
+.card-heading {
+    width: 150px;
+    flex-shrink: 0;
+}
+
+h2 a {
+    color: black;
+    text-decoration: none;
+}
+
+h2 a:hover {
+    color: red;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Causes card */
+.card.causes-card h2 {
+    margin-bottom: 5px;
+}
+
+.causes-card, .card.effects-card { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: flex-start;
+}
+.causes-card ul, .card.effects-card ul { 
+    margin-top: 0; 
+    padding-left: 25px; 
+}
+.causes-card li, .card.effects-card li { 
+    margin-bottom: 8px; 
+}
+
+.card.effects-card h2 {
+    margin-bottom: 5px;
+}
+
+.causes-card {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.split-column {
+    flex: 1;
+    border-top: 3px solid #8b2415;
+}
+
+.split-column.natural {
+    border-top-color: #5a7d3a;
+}
+
+/* bookmark hover(home) or follows the user like a creep lol */
+.bookmark {
+    background-color: #571209;
+    color: white;
+    width: 130px;
+    min-height: 250px;
+    padding: 15px;
+    box-sizing: border-box;
+
+    flex-shrink: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%);
+    position: sticky;
+    top: 75px;
+    align-self: flex-start;
+    transition: transform 0.3s ease;
+    animation: slideIn 0.7s ease-out;
+}
+
+.bookmark:hover { transform: translateY(-5px); }
+.bookmark h2 { font-size: 22px; }
+.bookmark h3 { font-size: 16px; }
+.bookmark p  { font-size: 13px; }
+
+/* Facts */
+.fact {
+    background-color: #571209;
+    color: white;
+    width: 130px;
+    padding: 15px 15px 40px;  
+    box-sizing: border-box;
+
+    flex-shrink: 0;
+    align-self: flex-start;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 85%, 0 100%);
+}
+
+.fact h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid white;  
+}
+
+.fact p {
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+}
+
+.card.has-fact {
+    position: relative;
+    padding-right: 190px;     
+}
+
+.card.has-fact .fact {
+    position: absolute;
+    top: 0;
+    right: 30px;
+}
+
+.card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.card-content p {
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Layout besides bookmark probably */
+.intro-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    width: 1000px;
+    max-width: 95%;
+    margin: 25px auto;
+}
+
+.intro {
+    flex: 1;
+    min-width: 0;
+    min-height: 250px;
+    padding: 30px;
+    box-sizing: border-box;
+    background: linear-gradient(120deg, #e5d5cd, #f0eded);
+    margin: 0;
+
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    animation: slideIn 0.7s ease-out; 
+}
+
+.intro-text h1 {
+    color: #4e0f06;
+    font-size: 28px;
+}
+
+.intro-text h2 {
+    color: #4e0f06;
+}
+
+.intro-text p {
+    line-height: 1.6;
+}
+
+.intro-link {
+    display: inline-block;
+    background-color: #4e0f06;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.intro-link:hover {
+    background-color: #8b2415;
+    transform: translateY(-4px);
+}
+
+/* Link source below */
+.source-link {
+    width: 900px; 
+    max-width: 95%;
+    margin-top: 20px;
+    padding: 12px 15px;
+
+    background-color: #e8d9d2;
+    border-left: 4px solid #4e0f06;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.source-link span {
+    font-weight: bold;
+    color: #4e0f06;
+}
+
+.source-link a {
+    color: #075c70;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-left: 5px;
+}
+
+.source-link a:hover {
+    color: #ba1200;
+}
+
+.card-heading h2 {
+    margin-bottom: 15px;
+}
+
+.card-main {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.reference-card .card-heading {
+    width: 20%;
+    flex-shrink: 0;
+}
+
+.source-link {
+    width: 900px;
+    margin: 0 auto 20px;    
+    padding: 12px 15px;
+    box-sizing: border-box;
+    background-color: #e8d9d2;
+    border-left: 4px solid #8b2415;
+    border-radius: 5px;
+    font-size: 14px;
+
+    animation: slideIn 0.7s ease-out;
+}
+
+.video-card {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.video-card h2 {
+    margin: 0 0 15px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 900px;
+    max-width: 95%;
+    margin: 20px auto;
+    animation: slideIn 0.7s ease-out;
+}
+
+.video-grid figure {
+    margin: 0;
+}
+
+.video-grid iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+}
+
+.video-grid iframe,
+.video-grid video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+}
+
+.video-item iframe,
+.video-item video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    background-color: #1a0603;
+}
+
+
+.video-grid figcaption {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 8px;
+}
+
+footer {
+    background-color: #4e0f06;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 6px auto;
+    max-width: 800px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.card.contact-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.contact-card h2 {
+    margin: 0;
+    color: #4e0f06;
+}
+
+.contact-card .contact-intro {
+    padding: 0 0 10px;
+    max-width: 60ch;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.contact-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px;
+    background: linear-gradient(120deg, #e5d5cd, #f0eded);
+    border-left: 4px solid #8b2415;
+    border-radius: 12px;
+    color: #4e0f06;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.contact-tile svg {
+    color: #8b2415;
+}
+
+.contact-label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-value {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+/* View */
+body {
+    overflow-x: hidden; /* stops the slide-in animation from causing sideways scroll */
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+@media (max-width: 800px) {
+
+    /* Header */
+    header {
+        height: 110px;
+        padding: 0 15px;
+        text-align: center;
+    }
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        position: static;
+        justify-content: center;
+        gap: 6px;
+        padding: 8px 10px;
+    }
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px;
+        min-height: 0;
+    }
+    .card p {
+        padding: 0;
+    }
+    .card-content p {
+        text-align: left;
+    }
+    .card h2 br {
+        display: none;
+    }
+    .card-heading,
+    .reference-card .card-heading {
+        width: 100%;
+    }
+    .card-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .card.has-fact {
+        padding-right: 20px;
+    }
+    .card.has-fact .fact {
+        position: static;
+        width: 170px;
+    }
+
+    .causes-card,
+    .split-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .split-column {
+        flex: none;
+        width: 100%;
+    }
+
+    .intro-layout {
+        flex-direction: column;
+        width: 95%;
+        gap: 15px;
+    }
+    .bookmark {
+        position: static;
+        width: 100%;
+        min-height: 0;
+        clip-path: none;
+        border-radius: 12px;
+    }
+    .intro {
+        width: 100%;
+        min-height: 0;
+        padding: 20px;
+    }
+    .intro-text h1 {
+        font-size: 24px;
+    }
+
+    .source-link {
+        width: 95%;
+    }
+    .source-link a {
+        display: inline-block;
+        margin: 4px 10px 0 0;
+    }
+
+    /* Videos and contact: one per row */
+    .video-grid,
+    .contact-grid {
+    grid-template-columns: 1fr;
+    }
+
+    footer {
+        margin-top: 30px;
+        padding: 15px;
+    }
+}
+/* Mobile view? */
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 22px;
+    }
+    nav a {
+        padding: 6px 8px;
+        font-size: 13px;
+    }
+    .card {
+        padding: 16px;
+    }
+}
