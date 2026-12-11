@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="t d">
+  <title id="t">An emergency go-bag</title>
+  <desc id="d">A backpack on the left and a list of six items to pack on the right: water, flashlight, first aid kit, important documents, respirator mask and phone charger.</desc>
+  <rect width="520" height="340" fill="#f1efef"/>
+  <rect x="40" y="70" width="150" height="220" rx="36" fill="#8b2415" stroke="#4e0f06" stroke-width="5"/>
+  <path d="M70 70 q20 -48 60 -48 q40 0 60 48" fill="none" stroke="#4e0f06" stroke-width="8"/>
+  <rect x="68" y="170" width="94" height="90" rx="14" fill="#571209" stroke="#4e0f06" stroke-width="4"/>
+  <rect x="95" y="195" width="40" height="8" rx="4" fill="#ffd6a5"/>
+  <rect x="62" y="104" width="106" height="40" rx="12" fill="#a8341f" stroke="#4e0f06" stroke-width="4"/>
+  <g font-family="Georgia, serif" font-size="21" fill="#4e0f06">
+    <text x="230" y="52" font-weight="bold" font-size="23">Pack these first</text>
+    <g fill="#8b2415"><circle cx="240" cy="90" r="8"/><circle cx="240" cy="132" r="8"/><circle cx="240" cy="174" r="8"/><circle cx="240" cy="216" r="8"/><circle cx="240" cy="258" r="8"/><circle cx="240" cy="300" r="8"/></g>
+    <text x="262" y="97">Drinking water</text>
+    <text x="262" y="139">Flashlight</text>
+    <text x="262" y="181">First aid kit</text>
+    <text x="262" y="223">Important documents</text>
+    <text x="262" y="265">Respirator mask</text>
+    <text x="262" y="307">Phone charger</text>
+  </g>
+</svg>

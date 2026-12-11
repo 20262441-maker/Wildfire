@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d">
+  <title id="t">The fire triangle</title>
+  <desc id="d">A triangle with a flame in the middle. The three sides are labeled heat, fuel and oxygen.</desc>
+  <rect width="480" height="360" fill="#f1efef"/>
+  <polygon points="240,40 440,320 40,320" fill="#e8d9d2" stroke="#4e0f06" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M240 130 C205 175 200 215 222 245 C230 255 250 255 258 245 C280 215 275 175 240 130 Z" fill="#e07b2a"/>
+  <path d="M240 180 C225 205 224 225 234 238 C238 243 244 243 248 238 C257 225 255 205 240 180 Z" fill="#ffd6a5"/>
+  <g font-family="Georgia, serif" font-weight="bold" fill="#4e0f06" text-anchor="middle">
+    <text x="240" y="28" font-size="26">Heat</text>
+    <text x="70" y="352" font-size="26">Fuel</text>
+    <text x="410" y="352" font-size="26">Oxygen</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="17" fill="#2a2a2a" text-anchor="middle">
+    <text x="240" y="290">Remove one side</text>
+    <text x="240" y="310">and the fire goes out</text>
+  </g>
+</svg>

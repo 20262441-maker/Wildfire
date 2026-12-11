@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d">
+  <title id="t">Clear space around a home</title>
+  <desc id="d">A top-down view of a house with three rings around it. The closest ring is labeled remove dry leaves. The middle ring is labeled trim and space plants. The outer ring is labeled clear dead brush.</desc>
+  <rect width="480" height="360" fill="#f1efef"/>
+  <rect x="20" y="15" width="440" height="330" rx="28" fill="#c9d6b4" stroke="#5a7d3a" stroke-width="3"/>
+  <rect x="80" y="62" width="320" height="236" rx="22" fill="#e6e0a8" stroke="#8b8a3a" stroke-width="3"/>
+  <rect x="140" y="108" width="200" height="144" rx="14" fill="#f2d6bf" stroke="#8b2415" stroke-width="3"/>
+  <polygon points="190,180 240,140 290,180" fill="#8b2415"/>
+  <rect x="200" y="180" width="80" height="48" fill="#4e0f06"/>
+  <rect x="228" y="198" width="24" height="30" fill="#ffd6a5"/>
+  <g font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#1d3a0a" text-anchor="middle">
+    <text x="240" y="40">Outer ring: clear dead brush</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#4d4d00" text-anchor="middle">
+    <text x="240" y="88">Middle: trim and space plants</text>
+  </g>
+  <g font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#4e0f06" text-anchor="middle">
+    <text x="240" y="130">Closest: no dry leaves</text>
+    <text x="240" y="274">Keep firewood away from the house</text>
+  </g>
+</svg>

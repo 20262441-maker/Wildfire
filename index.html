@@ -3,100 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="Wild.css">
+    <title>Home | Wildfire Awareness</title>
+    <meta name="description" content="Learn five simple habits that help prevent human-caused wildfires, and how to stay safe when one is near.">
+    <link rel="icon" type="image/svg+xml" href="images/flame.svg">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <header>
-        <h1>Wildfire Awareness</h1>
+        <p class="site-title">Wildfire Awareness</p>
     </header>
 
-    <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="About.html">About</a>
-        <a href="Cause.html">Causes of Wildfires</a>
-        <a href="Effects.html">Effects</a>
-        <a href="Preventions.html">Prevention</a>
-        <a href="Safety.html">Safety and Tips</a>
-        <a href="Gallery.html">Videos</a>
-        <a href="Contact.html">Contact</a>
+    <nav aria-label="Main menu">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/causes.html">Causes</a>
+        <a href="pages/effects.html">Effects</a>
+        <a href="pages/prevention.html">Prevention</a>
+        <a href="pages/safety.html">Safety</a>
+        <a href="pages/videos.html">Videos</a>
+        <a href="pages/faq.html">FAQ</a>
+        <a href="pages/contact.html">Contact</a>
     </nav>
 
-    <main>
+    <main id="main">
 
         <div class="intro-layout">
-        <div class="bookmark">
-            <h2>Wildfires</h2>
+            <aside class="bookmark">
+                <h2>Wildfires</h2>
+                <h3>Did You Know?</h3>
+                <p>Nearly 85% of wildland fires in the United States are caused by people.</p>
+            </aside>
 
-            <h3>Did You Know?</h3>
-
-            <p>
-            Wildfires can occur naturally or be caused
-            by human activities.
-            </p>
+            <section class="intro">
+                <div class="intro-text">
+                    <h1>Stop a Wildfire Before It Starts</h1>
+                    <p class="goal">Learn five simple habits that help prevent human-caused wildfires.</p>
+                    <p>
+                        In a few minutes you will know how to help protect your home,
+                        your family's health, and the forests and wildlife around you.
+                    </p>
+                    <div class="btn-row">
+                        <a class="btn" href="pages/prevention.html#steps">Start the 5-step guide</a>
+                        <a class="btn secondary" href="pages/safety.html#checklist">Get the safety checklist</a>
+                    </div>
+                </div>
+            </section>
         </div>
 
-        <section class="intro">
-
-         <div class="intro-text">
-        <h1>WILDFIRE AWARENESS</h1>
-        <h2>Understanding Wildfires,
-        Protecting Nature.</h2>
-
-        <p>
-            Discover the causes, effects, and prevention
-            of wildfires and learn how they affect
-            our environment.
-        </p>
-        <a href="About.html" class="intro-link">
-            Explore More →
-        </a>
-         </div>
+        <section class="card reference-card">
+            <div class="card-heading"><h2>What Is a Wildfire?</h2></div>
+            <div class="card-content">
+                <p>
+                    Wildfires are uncontrolled fires that spread through forests, grasslands,
+                    and other natural areas. They can destroy trees, harm wildlife, affect
+                    human health, and damage communities. Although some fires occur naturally,
+                    uncontrolled wildfires can cause serious environmental problems.
+                </p>
+            </div>
         </section>
+
+        <div class="source-link">
+            <span>Source:</span>
+            <a href="https://education.nationalgeographic.org/resource/wildfires/" target="_blank" rel="noopener noreferrer">National Geographic Education &#8599;</a>
         </div>
 
-       <div class="card reference-card">
-    <div class="card-main">
-        <div class="card-heading"><h2>Wildfires</h2></div>
+        <section class="card reference-card">
+            <div class="card-heading"><h2>Why Should We Care?</h2></div>
+            <div class="card-content">
+                <p>
+                    Wildfires affect forests, wildlife, people, and the environment.
+                    Some wildfires are a natural part of the environment and help certain plants grow,
+                    but uncontrolled fires can destroy animal habitats, damage forests,
+                    and threaten nearby communities.
+                </p>
+                <p>Here is what you gain when you help prevent them:</p>
+                <ul>
+                    <li><strong>Healthier air:</strong> wildfire smoke can affect people's health even far from the fire.</li>
+                    <li><strong>Safer homes:</strong> simple clearing and careful fire use protect your home and neighbors.</li>
+                    <li><strong>Protected nature:</strong> fewer fires means more habitat for wildlife.</li>
+                </ul>
+            </div>
+        </section>
 
-        <div class="card-content">
-            <p>
-                Wildfires are uncontrolled fires that spread through
-                forests, grasslands, and other natural areas. They can
-                destroy trees, harm wildlife, affect human health,
-                and damage communities. Although some fires occur
-                naturally, uncontrolled wildfires can cause serious
-                environmental problems.
-            </p>
+        <div class="feature-grid">
+            <article class="feature">
+                <img src="images/fire-behavior.svg" width="520" height="320"
+                     alt="Diagram of a hillside with flames at the bottom, an arrow showing fire running uphill, and wind pushing embers forward.">
+                <h2>Why fires start and spread</h2>
+                <p>See what causes wildfires and what makes them grow.</p>
+                <a href="pages/causes.html">Read about the causes</a>
+            </article>
+            <article class="feature">
+                <img src="images/defensible-space.svg" width="480" height="360"
+                     alt="Top-down drawing of a house with three rings of cleared space around it.">
+                <h2>How to prevent them</h2>
+                <p>Follow five steps for campfires, debris, and your home.</p>
+                <a href="pages/prevention.html#steps">Read the 5 steps</a>
+            </article>
+            <article class="feature">
+                <img src="images/go-bag.svg" width="520" height="340"
+                     alt="A backpack next to a list of six items to pack: water, flashlight, first aid kit, documents, respirator mask and phone charger.">
+                <h2>How to stay safe</h2>
+                <p>Prepare for smoke and know when to leave.</p>
+                <a href="pages/safety.html#checklist">Open the checklist</a>
+            </article>
         </div>
-    </div>
-</div>
 
-<div class="source-link">
-    <span>Source:</span>
-    <a href="https://education.nationalgeographic.org/resource/wildfires/"
-       target="_blank"
-       rel="noopener noreferrer">
-        National Geographic Education ↗
-    </a>
-</div>
-
-        <div class="card reference-card">
-            <h2>Why Should</br>
-                We Care?</h2>
-            <P>
-               We should care about wildfires because they can greatly affect forests, wildlife, people, and the environment. 
-               Although some wildfires are a natural part of the environment and help certain plants grow, uncontrolled fires can destroy animal habitats, damage forests, and threaten nearby communities.
-
-            </P>
-        </div>
+        <section class="cta-box">
+            <h2>Ready to make a difference?</h2>
+            <p>Read the 5-step guide, then share one tip with a friend or family member.</p>
+            <a class="btn" href="pages/prevention.html#steps">Start the 5-step guide</a>
+        </section>
 
     </main>
 
-     <footer>
-       <p>© 2026 Alenah Balutoc.</p>
+    <footer>
+        <p>&copy; 2026 Alenah Balutoc. All rights reserved.</p>
     </footer>
 
 </body>
