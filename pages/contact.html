@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Wildfire Awareness</title>
+    <meta name="description" content="Send a question or feedback about the Wildfire Awareness website.">
+    <link rel="icon" type="image/svg+xml" href="../images/flame.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <p class="site-title">Wildfire Awareness</p>
+    </header>
+
+    <nav aria-label="Main menu">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="causes.html">Causes</a>
+        <a href="effects.html">Effects</a>
+        <a href="prevention.html">Prevention</a>
+        <a href="safety.html">Safety</a>
+        <a href="videos.html">Videos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+
+    <main id="main">
+
+        <div class="page-title"><h1>Contact</h1></div>
+
+        <section class="card contact-card column-card">
+            <h2>Get in Touch</h2>
+            <p>
+                Have a question about this website or the wildfire information on it?
+                Call, send an email, or fill in the form below.
+            </p>
+            <div class="contact-grid">
+                <div class="contact-tile">
+                    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                        <path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/>
+                    </svg>
+                    <span class="contact-label">Phone</span>
+                    <span class="contact-value">09397723479</span>
+                </div>
+                <div class="contact-tile">
+                    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+                        <path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 12.3 19.5 7.1V7L12 12.2z"/>
+                    </svg>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">20262441@s.ubagio.edu</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="card form-card" aria-labelledby="form-title">
+            <h2 id="form-title">Send a Message</h2>
+
+            <p id="thanks" class="notice" role="status">
+                Thank you! Your form is complete. This is a practice form and does not send your answers
+                anywhere, so please use the email above to reach me.
+            </p>
+
+            <form action="contact.html#thanks" method="get">
+                <div class="field">
+                    <label for="fullname">Your name</label>
+                    <input type="text" id="fullname" required minlength="2" maxlength="60"
+                           pattern="[^0-9&lt;&gt;]{2,60}" title="Use 2 to 60 characters and no numbers." autocomplete="name">
+                    <p class="hint">Required. Use 2 to 60 characters and no numbers.</p>
+                    <p class="error">Enter your name with at least 2 characters and no numbers.</p>
+                </div>
+
+                <div class="field">
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" required maxlength="100" autocomplete="email">
+                    <p class="hint">Required. Example: name@example.com</p>
+                    <p class="error">Enter a full email address, such as name@example.com.</p>
+                </div>
+
+                <div class="field">
+                    <label for="age">Your age</label>
+                    <input type="number" id="age" min="10" max="100">
+                    <p class="hint">Optional. Enter a number from 10 to 100.</p>
+                    <p class="error">Enter a number from 10 to 100, or leave this blank.</p>
+                </div>
+
+                <div class="field">
+                    <label for="topic">Topic</label>
+                    <select id="topic" required>
+                        <option value="">Choose a topic</option>
+                        <option value="website">Question about the website</option>
+                        <option value="info">Wildfire information</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <p class="hint">Required. Pick the closest match.</p>
+                    <p class="error">Choose a topic from the list.</p>
+                </div>
+
+                <div class="field">
+                    <label for="message">Your message</label>
+                    <textarea id="message" required minlength="10" maxlength="500"></textarea>
+                    <p class="hint">Required. Write 10 to 500 characters.</p>
+                    <p class="error">Write at least 10 characters so I can understand your message.</p>
+                </div>
+
+                <div class="field check-field">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">I understand this is a practice form and nothing I type is sent or saved.</label>
+                    <p class="error">Tick this box to continue.</p>
+                </div>
+
+                <button type="submit" class="btn">Send message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Alenah Balutoc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
